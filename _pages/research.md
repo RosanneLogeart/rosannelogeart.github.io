@@ -9,7 +9,7 @@ classes: wide
 
 
 * **Does Access Mean Success? Political Connections and Influence** <br />
-  <a href="https://shs.hal.science/halshs-05669528" target="_blank">HAL Working Paper</a>
+  <a href="https://shs.hal.science/halshs-05669528" target="_blank">HAL Working Paper</a> -- <a href="https://drive.google.com/file/d/1D3MmZyl-5apQudunyvnNIqA7POWyvrhS/view?usp=share_link" target="_blank">Most recent version</a>
   <details open>
     <summary>Abstract</summary>
     This paper studies how access to policymakers relates to lobbying success and the role information transmission or political connections play, using evidence from European Commission regulations. I compile a new dataset of public comments on draft regulations and use natural language processing to identify which comments are accounted for in the changes from draft to adopted text. Combining these with data on meetings with Commission members, I show that organizations with access to policymakers are more successful, especially business organizations and organizations with more frequent meetings. Exploiting within-organization variation in access timing and policymakers' portfolios, I find no evidence that information transmission explains this gap. Leveraging the turnover of policymakers at a change of Commission in a difference-in-differences design, I find that political connections are a key channel through which access becomes influence.
