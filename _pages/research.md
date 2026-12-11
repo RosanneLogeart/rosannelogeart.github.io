@@ -28,7 +28,7 @@ classes: wide
   <a href="https://drive.google.com/file/d/1wrtv5oafxTCjytU7-dsuToBAgc_T3cyw/view?usp=share_link" target="_blank">Full paper</a>
   <details>
     <summary>Abstract</summary>
-    In democracies, elected representatives in legislatures compete with unelected bureaucrats for influence over policy outcomes. A determining factor in this competition is the legislature's procedural organization and endowment of tangible resources for legislative work, both of which shape its overall capacity for policy design and oversight. Importantly, nearly every democratic legislature is empowered to choose its organizational rules and resource endowment, creating a fascinating strategic choice at the heart of each democratic system: how much capacity will the legislature grant itself? We present a theoretical model of this choice in light of the legislative majority's present and expected orientation toward the bureaucracy, its preferential dissimilarity from the opposition, and its expectations for deselection. The model is parsimonious but rich, allowing us to better understand the historical development of legislatures as well as more recent institutional changes.
+    In democracies, elected representatives in legislatures compete with the executive for influence over policy outcomes. Key to this competition are the legislature's organization and endowment of tangible resources for legislative work, which shape its overall capacity for policy design and oversight and are chosen by the legislature itself. We present a theoretical model of a legislative majority's choice over its capacity for policy influence in light of its present and expected orientation toward the executive, its preferential dissimilarity from a potential replacement majority, and its expectations for turning the legislature over to the replacement. The model is adaptable to parliamentary and presidential systems, and helps us better understand historical and contemporary development of legislative capacity, which is critical to democratic responsiveness and accountability.
   </details>
   <br />
 
@@ -41,21 +41,13 @@ classes: wide
 
 ## Work in Progress
 
-* **Legislative Capacity Across OECD Member States**, with <a href="http://www.davidfortunato.com" target = "_blank">D. Fortunato</a> and <a href="https://fhollenbach.org" target = "_blank">F. Hollenbach</a>
-  <details>
-    <summary>Abstract</summary>
-    Legislatures vary in their capacity for detailed design and scrutiny of draft bills and oversight of the bureaucracy as a function of their formal powers and their endowment of tangible resources for legislative work. These resource endowments, such as member salaries, budgets for legislative staff, and session days, have been shown to be powerful predictors of interbranch interactions and legislative outcomes, but applied research is almost entirely limited to the study of (subnational) state governments in the US. We present new data on these resources for the national legislatures of OECD member states for the last several decades, documenting remarkable variability across units, as well as within-units over time. This variation in resource endowments presents substantial opportunity for new research in comparative political economy.
-  </details>
+* **Legislative Capacity Across US States**, with <a href="http://www.davidfortunato.com" target = "_blank">D. Fortunato</a> and <a href="https://fhollenbach.org" target = "_blank">F. Hollenbach</a>
   <br />
 
-* **Who lays down the law? Informational lobbying in the French assembly**, with <a href="https://www.parisschoolofeconomics.eu/personnes/clement-gras/" target = "_blank">C. Gras</a>
-  <details>
-    <summary>Abstract</summary>
-    This article analyzes informational lobbying within the French legislative process. Since 1995, political parties in France have been prohibited from receiving donations from legal entities. We compile novel datasets from the French legislative chambers and the public transparency authority, to connect lobbyists' efforts to legislative outputs from the members of parliament. We analyze the textual content of amendments alongside 69,763 declarations of interest representation activity using state-of-the-art natural language processing techniques. We shed light on the influence of informational lobbying on legislative content, both when it is sourced and when it is hidden. We assess how parliamentarians' time and resource constraints make them more or less dependent on lobbyists to shape legislation.
-  </details>
+* **Who lays down the law? Informational lobbying in the French assembly**, with <a href="https://grasclement.github.io/en/index.html" target = "_blank">C. Gras</a>
   <br />
 
-* **Fragmented Voices: The City of London and Post-Brexit Financial Negotiations**, with <a href="http://janagritters.com" target = "_blank">J. Grittersova</a>
+* **Fragmented Voices: The City of London and Post-Brexit Financial Negotiations**, with <a href="https://profiles.ucr.edu/jana.grittersova" target = "_blank">J. Grittersova</a>
   <br />
 
 ## Non-Academic Publications
