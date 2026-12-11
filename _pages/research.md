@@ -24,7 +24,7 @@ classes: wide
   </details>
   <br />
 
-* **Choosing Legislative Capacity: A Theoretical Model**, with <a href="http://www.davidfortunato.com" target = "_blank">D. Fortunato</a> and <a href="https://fhollenbach.org" target = "_blank">F. Hollenbach</a><br />
+* **Choosing Legislative Capacity: A Theoretical Model**, with <a href="https://fhollenbach.org" target = "_blank">F. Hollenbach</a> and <a href="http://www.davidfortunato.com" target = "_blank">D. Fortunato</a><br />
   <a href="https://drive.google.com/file/d/1wrtv5oafxTCjytU7-dsuToBAgc_T3cyw/view?usp=share_link" target="_blank">Full paper</a>
   <details>
     <summary>Abstract</summary>
